@@ -155,7 +155,7 @@ function App() {
               />
             </section>
           )}
-          <footer className="page-footer">CareQuential <span aria-hidden="true">·</span> A calmer way to care for every case.</footer>
+          <footer className="page-footer">CaseQuential <span aria-hidden="true">·</span> A calmer way to care for every case.</footer>
         </div>
       </main>
       {isFormOpen && (

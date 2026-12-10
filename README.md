@@ -1,6 +1,6 @@
-# CareQuential
+# CaseQuential
 
-CareQuential is a responsive support case dashboard for organizing customer questions, prioritizing follow-ups, and keeping track of resolutions. It is a beginner-friendly portfolio project built with fictional sample customers and cases; it does not connect to a real support system or use customer data.
+CaseQuential is a responsive support case dashboard for organizing customer questions, prioritizing follow-ups, and keeping track of resolutions. It is a beginner-friendly portfolio project built with fictional sample customers and cases; it does not connect to a real support system or use customer data.
 
 ## Features
 
@@ -58,7 +58,7 @@ You will need Node.js 20.19+ (or 22.12+) and npm.
 
 ## Local data note
 
-Cases are stored only in the current browser profile under the `carequential-cases` key. Clearing browser storage removes them. This demo has no login, server, or cross-device synchronization, so use fictional information only.
+Cases are stored only in the current browser profile under the `casequential-cases` key. Existing cases saved under the previous `carequential-cases` key are kept when you upgrade. Clearing browser storage removes them. This demo has no login, server, or cross-device synchronization, so use fictional information only.
 
 ---
 
